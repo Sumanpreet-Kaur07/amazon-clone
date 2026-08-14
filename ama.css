@@ -15,11 +15,13 @@ border: border-box;
     height: 50px;
     width:100px;
 }
-.logo{
-    background-image: url("https://www.shutterstock.com/image-vector/chattogram-bangladesh-april-24-2023-260nw-2292992631.jpg");
-height:50px;
+.logo {
+    background-image: url("https://thumbs.dreamstime.com/b/amazon-logo-amazon-logo-white-background-vector-format-avaliable-124289859.jpg");
+    height: 50px;
     width: 100px;
-    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 border{
     border: 2px solid transparent;
